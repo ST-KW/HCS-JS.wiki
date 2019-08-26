@@ -1,4 +1,4 @@
-
+### Basics
 
     console.log("Hello World!");
     consle.log("Hello World!");
@@ -7,20 +7,19 @@
     console.log('Hello World!'); // both works ' or " but don't mix works
     console.log("Hello World!") // ; is optional
 
-
-***
-
     console.log("Hello World!");
     console.log("How are you?");
     console.log("Fine. Thanks.");
 
-   Hello World!
-   How are you?
-   Fine. Thanks.
+Output is:
 
-***
+    Hello World!
+    How are you?
+    Fine. Thanks.
 
-Variable is something like a Container e.g. for Numbers, Text. (https://de.wikipedia.org/wiki/Variable_(Programmierung))
+### Variables
+
+A Variable is something like a Container e.g. for Numbers, Text. (https://de.wikipedia.org/wiki/Variable_(Programmierung))
 A - Z, a-z, 0-9 and _ // Sysle is CamelCase (https://de.wikipedia.org/wiki/Binnenmajuskel#Programmiersprachen)
 
 ***
@@ -114,7 +113,85 @@ console.log(sayHello);
 
 console.log(sayHello + " I'am " + age + " years old and I work as an " + job +".");
 
+###
 
+/* 
+
+Comparison
+
+== Equality
+!= Difference
+>
+>=
+<
+<=
+
+*/
+
+var a = 10;
+var b = 5 + 5;
+
+var result = a == b;
+console.log(result);
+
+var result = a != b;
+console.log(result);
+
+###
+
+// if statements
+
+var age = 39;
+
+if (age >= 40) {
+  console.log("Hey, you are old!");
+} else {
+  console.log("Hey, you are young!");
+}
+
+console.log(".................");
+console.log("End.")
+
+###
+// Exercise: Show the biggest number.
+
+var a = 5;
+var b = 23;
+var c = 42;
+
+if (a > b) {
+  //console.log(a);
+  var max = a;
+} else {
+  //console.log(b);
+  var max = b;
+}
+
+/*
+if (max > c) {
+  console.log(max);
+} else {
+  console.log(c);
+}
+*/
+
+// a little bit smarter
+
+if (c > max) {
+  max = c;
+}
+
+console.log(max);
+
+###
+
+/* 
+
+ Logical operators
+
+ && (and) || (or)
+
+*/
 
 ## Links
 * https://hamburgcodingschool.com/en/courses/learntocode-js-3/
