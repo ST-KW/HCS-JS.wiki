@@ -37,6 +37,66 @@ var myName = "ST";
 
 console.log(myName); // Comment
 
+###
+
+/* Math operators
+
++ - * / 
+
+% (Modulo)
+
+*/
+
+var a = 7;
+var b = 3; 
+
+var sum = a + b + 5 * 2; // JS hält sich an Punktrechnung geht vor Strichrechnung und geht dann von links nach rechts.
+
+// Wie verhält sich Modulo?
+
+//console.log(sum);
+
+// Show all simple operations
+
+var sum = a + b;
+console.log(sum);
+
+var sub1 = a - b;
+console.log(sub1);
+
+var sub2 = b - a;
+console.log(sub2);
+
+var diff1 = a / b;
+console.log(diff1);
+
+var diff2 = b / a;
+console.log(diff2);
+
+var mul = a * b;
+console.log(mul);
+
+var mod = a % b;
+console.log(mod);
+
+###
+
+// concatenation / Verkettung
+
+// +
+
+var pre = "Hello I'am "
+var firstName = "ST";
+var lastName = "KW";
+var after = "!"
+var fullName = firstName + " " + lastName;
+var all = pre + fullName + after;
+
+console.log(all);
+console.log("Hello I'am " + fullName + "!");
+
+
+
 
 ## Links
 * https://hamburgcodingschool.com/en/courses/learntocode-js-3/
