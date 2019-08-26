@@ -95,6 +95,24 @@ var all = pre + fullName + after;
 console.log(all);
 console.log("Hello I'am " + fullName + "!");
 
+###
+
+// concatenation / Verkettung
+
+// +
+
+var pre = "Hello I'am "
+var firstName = "ST";
+var lastName = "KW";
+var after = "!"
+var fullName = firstName + " " + lastName;
+var age = 40;
+var job = "artist";
+var sayHello = pre + fullName + after;
+
+console.log(sayHello);
+
+console.log(sayHello + " I'am " + age + " years old and I work as an " + job +".");
 
 
 
