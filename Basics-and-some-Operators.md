@@ -22,29 +22,24 @@ Output is:
 A Variable is something like a Container e.g. for Numbers, Text. (https://de.wikipedia.org/wiki/Variable_(Programmierung))
 A - Z, a-z, 0-9 and _ // Sysle is CamelCase (https://de.wikipedia.org/wiki/Binnenmajuskel#Programmiersprachen)
 
-***
+### Comments
 
-     /* 
-     Multi line comment.
+    /* 
+       Multi line comment.
     */
 
-    var thisIsAnExampleOfCamelCase;
+    // Single line comment.
 
-    // Singel line comment.
-
-var myName = "ST";
-
-console.log(myName); // Comment
+    var myName = "ST";
+    console.log(myName); // Comment
 
 ###
 
-/* Math operators
-
-+ - * / 
-
-% (Modulo)
-
-*/
+    /* 
+       Math operators
+        + - * / 
+        % (Modulo)
+    */
 
 var a = 7;
 var b = 3; 
