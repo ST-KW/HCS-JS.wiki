@@ -22,6 +22,10 @@ Output is:
 A Variable is something like a Container e.g. for Numbers, Text. (https://de.wikipedia.org/wiki/Variable_(Programmierung))
 A - Z, a-z, 0-9 and _ // Sysle is CamelCase (https://de.wikipedia.org/wiki/Binnenmajuskel#Programmiersprachen)
 
+    var myName = "ST"; // variable with text content ST
+    var number = "23"; // variable with text content 23
+    var number = 23; // variable with content number 23
+
 ### Comments
 
     /* 
